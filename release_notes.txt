@@ -1,0 +1,4 @@
+ShopSphere release readiness notes
+Webhook retries are the main blocker for checkout integration.
+ACTION: Kiran Rao | Add payment webhook monitoring alerts | 2026-12-24
+ACTION: Rahul Verma | Prepare go-live smoke test checklist | 2027-01-08
